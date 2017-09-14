@@ -1,0 +1,1 @@
+This will be the current progress with the Nao and where we are going. We have been working around trying to get the Nao robot to recognize objects. 
